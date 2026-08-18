@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.vscode/
+.idea/
+*.log
+homechef-backend/
+srinathsai-website/
+qa-report/
+ai-data-analyst/
+backend/
+prisma/
+prisma.config.ts
+package.json
+package-lock.json
+First Project/
+.env
